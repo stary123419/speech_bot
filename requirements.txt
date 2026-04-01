@@ -1,0 +1,4 @@
+python-telegram-bot
+gTTS
+python-dotenv
+pydub
